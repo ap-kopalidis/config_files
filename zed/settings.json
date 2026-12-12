@@ -1,0 +1,63 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "disable_ai": true,
+  "telemetry": {
+    "diagnostics": true,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "on_new_window": "empty_tab",
+  "restore_on_startup": "empty_tab",
+  "ui_font_size": 16,
+  "theme": {
+    "mode": "system",
+    "light": "Rosé Pine Dawn",
+    "dark": "Rosé Pine Moon",
+  },
+
+  // Editor settings
+    "buffer_font_family": "CaskaydiaCove Nerd Font Mono",
+    "buffer_font_size": 15,
+    "buffer_font_weight": 500,
+    "buffer_font_features": {
+      "calt": true,
+      "ss01": true,
+      "liga": true
+    },
+    "buffer_line_height": {
+      "custom": 1.47
+    },
+    "sticky_scroll": {
+      "enabled": false
+    },
+
+    // Terminal settings
+    "terminal": {
+      "font_family": "CaskaydiaCove Nerd Font Mono",
+      "font_size": 14,
+      "font_weight": 500,
+      "line_height": {
+        "custom": 1.4
+      },
+      "cursor_shape": "block"
+    },
+
+    "line_ending": "enforce_lf",
+
+    "format_on_save": "off",
+    "autosave": "off",
+
+    // Override languages that enable format_on_save by default
+    "languages": {
+      "Rust": { "format_on_save": "off" },
+      "Go": { "format_on_save": "off" },
+      "TypeScript": { "format_on_save": "off" }
+    }
+}

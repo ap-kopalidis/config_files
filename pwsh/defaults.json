@@ -1,0 +1,21 @@
+{
+"profiles":
+    {
+        "defaults":
+        {
+            "colorScheme": "rose-pine-moon",
+            "cursorShape": "filledBox",
+            "font":
+            {
+                "face": "CaskaydiaCove Nerd Font"
+            },
+            "features":
+                {
+                    "calt": 1,
+                    "liga": 1,
+                    "ss01": 1
+                },
+            "opacity": 66
+        }
+    }
+}

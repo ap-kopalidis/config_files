@@ -1,0 +1,31 @@
+{
+    "workbench.startupEditor": "none",
+    "workbench.colorTheme": "Rosé Pine Moon",
+    "workbench.iconTheme": "rose-pine-symbols",
+    "vscode-pets.theme": "library",
+    "vscode-pets.petSize": "medium",
+
+    // Editor Settings
+    "editor.fontFamily": "CaskaydiaCove Nerd Font Mono",
+    "editor.fontSize": 15,
+    "editor.fontWeight": "500",
+    "editor.fontLigatures": "'calt', 'ss01', 'liga'",
+    "editor.lineHeight": 22,
+    "editor.stickyScroll.enabled": false,
+    "editor.formatOnSave": false,
+    "files.autoSave": "off",
+    "files.eol": "\n",
+
+    // Terminal Settings
+    "terminal.integrated.fontFamily": "CaskaydiaCove Nerd Font Mono",
+    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.fontWeight": "500",
+    "terminal.integrated.lineHeight": 1.4,
+    "terminal.integrated.cursorStyle": "block",
+    "terminal.integrated.profiles.windows": {
+        "PowerShell 7": {
+        "path": "C:\\Program Files\\PowerShell\\7\\pwsh.exe"
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "PowerShell 7"
+}
